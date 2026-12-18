@@ -20,5 +20,5 @@ An interactive webcam hand-gesture and tracking app (`hand_control.exe`) built f
 ## Download & Releases
 Get **`hand_control.exe`** from the **Releases** section of this repository once published. 
 
-## Releases
-Downloadable builds or `.exe` files can be attached under the **Releases** section once created.
+## Download & Releases
+- **Release Assets (`v1.0.0`):** [Download HandControl.exe & Source Files](https://github.com/ibadcodes/hand_controller/releases/tag/v1.0.0)
